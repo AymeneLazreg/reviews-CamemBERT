@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+
+
+# sorties d'entraînement / checkpoints
+camembert-allocine-runs/
+
+# modèle final (souvent trop lourd pour GitHub)
+camembert-allocine-sentiment/
+
+# logs
+*.log
